@@ -14,6 +14,12 @@ livery = {
 	{"SK60_CanopyFrame",				DIFFUSE				,	"SK60_CanopyFrame", 						false};
 	{"SK60_CanopyFrame",				ROUGHNESS_METALLIC	,	"SK60_CanopyFrame_roughmet", 			false};
 	{"SK60_CanopyFrame",				NORMAL_MAP			,	"SK60_CanopyFrame_normal", 					false};
+	{"SK60_PilotBody1",			DIFFUSE				,	"SK60_PilotBody", 						false};
+	{"SK60_PilotBody1",			ROUGHNESS_METALLIC			,	"SK60_PilotBody_roughmet", 				false};
+	{"SK60_PilotBody1",			NORMAL_MAP			,	"SK60_PilotBody_normal", 				false};
+	{"H166_Helmet",			DIFFUSE				,	"H166_Helmet", 							false};
+	{"H166_Helmet",			ROUGHNESS_METALLIC			,	"H166_Helmet_roughmet", 				false};
+	{"H166_Helmet",			NORMAL_MAP			,	"H166_Helmet_normal", 					false};
 	
 	
 		--BORT NUMBERS---------------------------------------------------------------	
